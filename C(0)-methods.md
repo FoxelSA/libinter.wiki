@@ -7,5 +7,5 @@ This pages present the implemented two dimensional interpolation methods that ar
 Considering a simple pattern of eight by eight pixels given by the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-bigger.jpg?raw=true"height="256" width="256"> 
 </p>
