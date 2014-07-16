@@ -10,7 +10,7 @@ Those methods are derived using a very simple procedure. The interpolation funct
 
 where n is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a_i,j factors are computed solving the linear system : 
 
-	__A__ __a__ = __p__
+	''A'' __a__ = __p__
 
 where __A__ is the matrix that contain the standarized powers of x and y, __a__ is the a_i,j vector and __p__ is the vector that contains the sampled point from the grid on which interpolation applies.
 
