@@ -10,7 +10,7 @@ The following pages gives access to the presentation of the feature provided by 
 
 Presentation : two dimensional methods
 
-[C(0) methods](C(0) methods)
+[C(0) interpolation methods](C(0) methods)
 
 
 ## Dependencies and compilation
