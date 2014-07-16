@@ -21,3 +21,9 @@ Considering the fast bicubic interpolation method (_inter_bicubicf_), the upscal
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bicubicf.jpg?raw=true"height="256" width="256"> 
 </p>
+
+Using the fast bipentic interpolation method (_inter_bipentic_), which is an order six methods, the upscaled pattern is given by the image below : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> 
+</p>
