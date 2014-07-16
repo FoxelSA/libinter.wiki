@@ -6,7 +6,7 @@ This pages present the implemented two dimensional interpolation methods that ar
 
 Those methods are derived using a very simple procedure. The interpolation function is expressed as follow : 
 
-	f(x,y) = \Sigma
+	f(x,y) = Σ(i=0 to n) a_i x^i y^i
 
 ## Demonstration
 
