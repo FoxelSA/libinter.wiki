@@ -15,3 +15,9 @@ an upscaled image is created, that is 32 times bigger in terms of width and heig
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bilinearf.jpg?raw=true"height="256" width="256"> 
 </p>
+
+Considering the fast bicubic interpolation method (_inter_bicubicf_), the upscaled pattern is provided by the following image : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bicubicf.jpg?raw=true"height="256" width="256"> 
+</p>
