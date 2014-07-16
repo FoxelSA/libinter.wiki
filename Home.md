@@ -1,0 +1,21 @@
+## Overview
+
+The libinter library is dedicated to interpolation methods. It provides fast interpolation methods
+using several order schemes and methods. It goal is to provides a large spectrum of interpolation
+methods adaptable to different situation and constraints.
+
+## Presentation
+
+## Dependencies and compilation
+
+The libinter library require the GNU gcc compiler and make to build the binaries. The documentation is generate using doxygen through make.
+
+To build the binaries using make, use the command : 
+
+	make clean && make all
+
+To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
