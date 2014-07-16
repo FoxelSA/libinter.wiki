@@ -6,6 +6,12 @@ methods adaptable to different situation and constraints.
 
 ## Presentation
 
+The following pages gives access to the presentation of the feature provided by the libinter library. For each section, results are presented to give an overview of the implemented methods.
+
+Presentation : two dimensional methods
+
+
+
 ## Dependencies and compilation
 
 The libinter library require the GNU gcc compiler and make to build the binaries. The documentation is generate using doxygen through make.
