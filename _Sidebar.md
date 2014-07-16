@@ -2,4 +2,4 @@
 
 Presentation : two dimensional methods
 
-* [Two dimensional methods](Two dimensional methods)
+* [C(0) methods](C(0) methods)
