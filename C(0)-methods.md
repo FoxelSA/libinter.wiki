@@ -27,3 +27,5 @@ Using the fast bipentic interpolation method (_inter_bipentic_), which is an ord
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> 
 </p>
+
+It is easy to understand that the execution speed decreases severly with the increasing of the order of the considered method. Inversely, the quality of the result increases with the increasing of the method order.
