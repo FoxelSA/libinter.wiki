@@ -9,3 +9,9 @@ Considering a simple pattern of eight by eight pixels given by the following ima
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-bigger.jpg?raw=true"height="256" width="256"> 
 </p>
+
+an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation method. Starting with the __bilinearf__, for fast bilinear interpolation, the result of upscaled pattern is given by : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bilinearf.jpg?raw=true"height="256" width="256"> 
+</p>
