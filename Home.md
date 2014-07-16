@@ -1,6 +1,6 @@
 ## Overview
 
-The libinter library is dedicated to interpolation methods. The provided interpolation methods have different orders to provide a large spectrum of interpolation methods adaptable to different situations and constraints.
+The libinter library is dedicated to interpolation methods. The provided interpolation methods have different orders to provide schemes that can fit a large spectrum of situations and constraints.
 
 ## Presentation
 
