@@ -6,9 +6,13 @@ This pages present the implemented two dimensional interpolation methods that ar
 
 Those methods are derived using a very simple procedure. The interpolation function is expressed as follow : 
 
-	f(x,y) = Σ(i=0 to n) a_i x^i y^i
+	f(x,y) = Σ(i=0 to n;j=0 to n) a_i,j x^i y^j
 
-where n is equal to one for bilinear, three for bicubic and so on.
+where n is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a_i,j factors are computed solving the linear system : 
+
+	__A__ __a__ = __p__
+
+where __A__ is the matrix that contain the standarized powers of x and y, __a__ is the a_i,j vector and __p__ is the vector that contains the sampled point from the grid on which interpolation applies.
 
 ## Demonstration
 
