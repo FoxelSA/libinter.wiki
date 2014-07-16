@@ -12,7 +12,7 @@ where n is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a
 
 &nbsp;&nbsp;&nbsp;&nbsp;A __a__ = __p__
 
-where __A__ is the matrix that contain the standarized powers of x and y, __a__ is the a_i,j vector and __p__ is the vector that contains the sampled point from the grid on which interpolation applies.
+where __A__ is the matrix that contain the standarized powers of x and y, __a__ is the a_i,j vector and __p__ is the vector that contains the sampled point from the grid on which interpolation applies and that correspond to their relative x and y value stored in the __A__ matrix. A common denominator is finaly computed for proper implementation.
 
 ## Demonstration
 
