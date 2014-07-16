@@ -6,9 +6,9 @@ This pages present the implemented two dimensional interpolation methods that ar
 
 Those methods are derived using a very simple procedure. The interpolation function is expressed as follow : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n;j=0 to n) a_{i,j} x^i y^j
+&nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n;j=0 to n) a_i,j x^i y^j
 
-where n is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a_{i,j} factors are computed solving the linear system : 
+where n is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a_i,j factors are computed solving the linear system : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;A __a__ = __p__
 
