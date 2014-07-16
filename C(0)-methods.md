@@ -8,6 +8,8 @@ Those methods are derived using a very simple procedure. The interpolation funct
 
 	f(x,y) = Σ(i=0 to n) a_i x^i y^i
 
+where n is equal to one for bilinear, three for bicubic and so on.
+
 ## Demonstration
 
 Considering a simple pattern of eight by eight pixels given by the following image : 
