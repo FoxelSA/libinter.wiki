@@ -6,7 +6,7 @@ The libinter library is dedicated to interpolation methods. The provided interpo
 
 The following pages give access to the presentations of the feature provided by the libinter library. For each section, results are presented to give an overview of the implemented methods.
 
-Presentation : two dimensional methods
+Presentation : 2-dimensional methods
 
 [C(0) interpolation methods](C(0) methods)
 
