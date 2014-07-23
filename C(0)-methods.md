@@ -2,8 +2,6 @@
 
 This page presents the implemented two dimensional interpolation methods that are element of C(0). Those methods are the most fastest ones but have only simple continuity. For graphical results, such as image scaling or tranform, this weak condition on continuity induce no visible reduction of quality. This can be explained by the fact that discontinuities of the first derivative are small. One has to keep in mind that C(0) methods can induce numerical difficulties when applied in more advanced simulation softwares.
 
-## Mathematical background
-
 Those methods are derived using a very simple procedure. The interpolation function is expressed as follow : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n;j=0 to n) a_i,j x^i y^j
