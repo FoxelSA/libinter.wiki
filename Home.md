@@ -12,14 +12,18 @@ Presentation : 2D methods
 
 ## Dependencies
 
-The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). To generate the documentation, use the command : 
+Documentation is build using doxygen : 
 
-	make documentation
-
-When documentation is generated, the previous one is preliminary removed.
+* __doxygen__ <[doxygen](http://www.stack.nl/~dimitri/doxygen/)>
 
 ## Compilation
 
 To build the binaries using make, use the command : 
 
 	make clean && make all
+
+To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
