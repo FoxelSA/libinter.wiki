@@ -14,7 +14,7 @@ Presentation : 2D methods
 
 Documentation is build using doxygen : 
 
-* __doxygen__ <[doxygen](http://www.stack.nl/~dimitri/doxygen/)>
+* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
 
 ## Compilation
 
