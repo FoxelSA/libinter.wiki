@@ -3,6 +3,6 @@
 
 &nbsp; Presentation : 2D methods
 
- * [C(0) methods](C(0) methods) 
+ * [2D C(0) class methods](2D C(0) class methods) 
 <br>
 &nbsp;
