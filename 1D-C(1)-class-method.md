@@ -18,4 +18,4 @@ Specifying the derivative allows to build C(1) class interpolant for a collectio
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-1D/cubic-example.jpg?raw=true"height="256" width="256"> 
 </p>
 
-Derivative value at a point x is obtained using the slope defined by the two nearest point. Null derivatives are considered at the boundaries.
+Derivative value at a point x is obtained using the slope defined by the two nearest points. Null derivatives are considered at the boundaries.
