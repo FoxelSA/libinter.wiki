@@ -1,6 +1,5 @@
+&nbsp; [Home](home)
 
-[Home](home)
+&nbsp; Presentation : 2D methods
 
-Presentation : 2D methods
-
-* [C(0) methods](C(0) methods)
+&nbsp; * [C(0) methods](C(0) methods)
