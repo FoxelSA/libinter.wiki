@@ -8,7 +8,7 @@ The following pages give access to the presentations of the feature provided by 
 
 Presentation : 2D methods
 
-* [C(0) methods](C(0) methods)
+* [2D C(0) class methods](2D C(0) class methods)
 
 ## Development - beta 0.2 (master)
 
