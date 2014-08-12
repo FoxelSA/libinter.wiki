@@ -5,7 +5,7 @@
 
  * [2D C(0) class methods](2D C(0) class methods) 
 
-&nbsp; Development : 
+&nbsp; Development : logs
 
  * [Development page](Development)
 
