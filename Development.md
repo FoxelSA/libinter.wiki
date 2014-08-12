@@ -4,7 +4,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2**
 
- * 1D elementary cubic method : [1D C(1) class method](1D C(1) class method)
+***Added*** 1D elementary cubic method : [1D C(1) class method](1D C(1) class method)
 
 **Release 0.1 (v0.1)**
 
