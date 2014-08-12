@@ -8,4 +8,4 @@ Addition : [1D C(1) class method](1D C(1) class method)
 
 **Beta 0.1 - Released 0.1 (v0.1)**
 
-Addition : [C(0) methods](C(0) methods)
+Addition : [2D C(0) class methods](2D C(0) class methods)
