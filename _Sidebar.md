@@ -9,4 +9,3 @@
 
  * [Development page](Development)
 
-<br>
