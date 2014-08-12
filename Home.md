@@ -10,7 +10,7 @@ Presentation : 2D methods
 
 * [2D C(0) class methods](2D C(0) class methods)
 
-## Development - beta 0.2 (master)
+## Development
 
 The libinter is currently released under release 0.1 (v0.1). The master branch contains the functionnal beta 0.2 version, toward release 0.2. Read the [development page](Development) for more information and documentation about the current state of master branch.
 
