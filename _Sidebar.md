@@ -3,11 +3,11 @@
 
 &nbsp; Presentation : 2D methods
 
-  * [2D C(0) class methods](2D C(0) class methods) 
+ * [2D C(0) class methods](2D C(0) class methods) 
 
 &nbsp; Development : 
 
-  * [Development page](Development)
+ * [Development page](Development)
 
 <br>
 
