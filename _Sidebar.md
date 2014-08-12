@@ -1,7 +1,7 @@
 &nbsp; <br> &nbsp; 
 [Home](home)
-&nbsp; 
+<br> &nbsp;
 Presentation : 2D methods
-&nbsp; 
+<br> &nbsp; 
 * [C(0) methods](C(0) methods) 
 <br> &nbsp;
