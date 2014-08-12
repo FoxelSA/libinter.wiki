@@ -1,4 +1,3 @@
-<br>
 &nbsp; [Home](home)
 
 &nbsp; Presentation : 2D methods
