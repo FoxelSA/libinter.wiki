@@ -12,7 +12,7 @@ Presentation : 2D methods
 
 ## Development - beta 0.2 (master)
 
-The libinter is currently released under release 0.1 (v0.1). The master branch contains the functionnal beta 0.2 version, toward release 0.2. Read the [Development](development page) for more information and documentation about the current state of master branch.
+The libinter is currently released under release 0.1 (v0.1). The master branch contains the functionnal beta 0.2 version, toward release 0.2. Read the [development page](Development) for more information and documentation about the current state of master branch.
 
 ## Dependencies
 
