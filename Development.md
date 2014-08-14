@@ -5,7 +5,7 @@ This page gives access to development history. It gives the added features accor
 **Beta 0.2 - Current (master)**
 
 Addition : [1D C(1) class method](1D C(1) class method) <br>
-Addition : [2D C() class method - beta 0.2](2D C() class method) - Biheptic interpolation method
+Addition : [2D C() class method - Biheptic interpolation method](2D C() class method - beta 0.2)
 
 **Beta 0.1 - Released 0.1 (v0.1)**
 
