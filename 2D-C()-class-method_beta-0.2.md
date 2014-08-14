@@ -1,0 +1,47 @@
+## Overview
+
+This page presents the implemented two dimensional interpolation methods that are element of C(0). Those methods are the most fastest ones but have only simple continuity. For graphical results, such as image scaling or tranform, this weak condition on continuity induce no visible reduction of quality. This can be explained by the fact that discontinuities of the first derivative are small. One has to keep in mind that C(0) methods can induce numerical difficulties when applied in more advanced simulation softwares.
+
+Those methods are derived using a very simple procedure. The interpolation function is expressed as follow : 
+
+&nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n;j=0 to n) a_i,j x^i y^j
+
+where n is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a_i,j factors are computed solving the linear system : 
+
+&nbsp;&nbsp;&nbsp;&nbsp;**A** **a** = **s**
+
+where **A** is the matrix that contain the standarized powers of x and y, **a** is the a_i,j vector and **s** is the vector that contains the sampled points from the grid on which interpolation applies and that correspond to their relative x and y value stored in the **A** matrix. A common denominator is finaly computed for clean implementation.
+
+## Demonstration
+
+Considering a simple pattern of eight by eight pixels given by the following image : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-bigger.jpg?raw=true"height="256" width="256"> 
+</p>
+
+an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation method. Starting with the fast bilinear interpolation (_inter_bilinearf_) the result of upscaled pattern is given by : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bilinearf.jpg?raw=true"height="256" width="256"> 
+</p>
+
+Considering the fast bicubic interpolation method (_inter_bicubicf_), the upscaled pattern is provided by the following image : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bicubicf.jpg?raw=true"height="256" width="256"> 
+</p>
+
+Using the fast bipentic interpolation method (_inter_bipentic_), which is an order six methods, the upscaled pattern is given by the image below : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> 
+</p>
+
+Addition : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bihepticf.jpg?raw=true"height="256" width="256"> 
+</p>
+
+It is easy to understand that the execution speed decreases severly with the increasing of the order of the considered method. Inversely, the quality of the result increases with the increasing of the method order.
