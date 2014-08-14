@@ -38,7 +38,7 @@ Using the fast bipentic interpolation method (_inter_bipentic_), which is an ord
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> 
 </p>
 
-Addition : 
+Using the fast biheptic interpolation method :
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bihepticf.jpg?raw=true"height="256" width="256"> 
