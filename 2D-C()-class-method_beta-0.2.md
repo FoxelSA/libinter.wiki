@@ -27,7 +27,7 @@ an upscaled image is created, that is 32 times bigger in terms of width and heig
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bicubicf.jpg?raw=true"height="256" width="256"> 
 </p>
 
-Using the order six fast bipentic (_li_bipentic_) and the order eight fast biheptic (_li_biheptic), the obtained upscaled image is respectively shown by the following images : 
+Using the order six fast bipentic (_li_bipentic_) and the order eight fast biheptic (_li_biheptic), the obtained upscaled respective image is shown by the following images : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> &nbsp;
