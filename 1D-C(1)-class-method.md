@@ -1,4 +1,4 @@
-## Overview
+## Overview - Beta 0.2
 
 This page presents the implemented 1-dimensionnal interpolation methods that are part of the C(1) class. The libinter provides, for now, the standard elementary cubic interpolation method.
 
