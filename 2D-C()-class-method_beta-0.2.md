@@ -20,10 +20,11 @@ Considering a simple pattern of eight by eight pixels given by the following ima
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-bigger.jpg?raw=true"height="256" width="256"> 
 </p>
 
-an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation method. Starting with the fast bilinear interpolation (_inter_bilinearf_) the result of upscaled pattern is given by : 
+an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation method. Starting with the fast bilinear (_li_bilinearf_) and the fast bicubic (_li_bicubicf_) interpolation method, the obtained upscaled images are respectively : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bilinearf.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bilinearf.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bicubicf.jpg?raw=true"height="256" width="256"> 
 </p>
 
 Considering the fast bicubic interpolation method (_inter_bicubicf_), the upscaled pattern is provided by the following image : 
