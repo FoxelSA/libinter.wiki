@@ -21,18 +21,12 @@ Considering a simple pattern of eight by eight pixels given by the following ima
 <i>Considered pattern</i>
 </p>
 
-<figure>
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-bigger.jpg?raw=true"height="256" width="256">
-<figcaption>Caption goes here</figcaption>
-</figure>
-
 an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation methods. Starting with the fast bilinear (_li_bilinearf_) and the fast bicubic (_li_bicubicf_) interpolation methods, the obtained upscaled images are respectively : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bilinearf.jpg?raw=true"height="256" width="256"> &nbsp;
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bicubicf.jpg?raw=true"height="256" width="256"> <br>
-<i>Order two bilinear</i> &nbsp;
-<i>Order four bicubic</i>
+<i>Bilinear (left) and bicubic (right) interpolation resutls</i>
 </p>
 
 Using the order six fast bipentic (_li_bipentic_) and the order eight fast biheptic (_li_biheptic), the obtained upscaled respective image is shown by the following images : 
