@@ -34,8 +34,7 @@ Using the order six fast bipentic (_li_bipentic_) and the order eight fast bihep
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> &nbsp;
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bihepticf.jpg?raw=true"height="256" width="256"> <br>
-<i>Order six bipentic</i> &nbsp;
-<i>Order eight biheptic</i>
+<i>O(6) Bipentic (left) and O(8) biheptic (right) interpolation resutls</i>
 </p>
 
 It is easy to understand that the execution speed decreases severly with the increasing of the order of the considered method. Inversely, the quality of the result increases with the increasing of the method order.
