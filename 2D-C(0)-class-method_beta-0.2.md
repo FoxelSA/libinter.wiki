@@ -37,12 +37,20 @@ Considering the fast bicubic interpolation method (_li_bicubicf_), the following
 <i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
-Using the order six fast bipentic (_li_bipentic_) and the order eight fast biheptic (_li_biheptic), the obtained upscaled respective image is shown by the following images : 
+Using the fast bipentic interpolation method (_li_bipenticf_), with a multivariable polynomial degree of ten and error order of six, the following images are computed : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bihepticf.jpg?raw=true"height="256" width="256"> <br>
-<i>O(6) Bipentic (left) and O(8) biheptic (right) interpolation resutls</i>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticfx16.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticf_16.jpg?raw=true"height="256" width="256"> <br>
+<i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
+</p>
+
+Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a multivariable polynomial degree of fourteen and error order of eight, the following results are obtained : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticfx16.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticf_16.jpg?raw=true"height="256" width="256"> <br>
+<i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
 It is easy to understand that the execution speed decreases severly with the increasing of the order of the considered method. Inversely, the quality of the result increases with the increasing of the method order.
