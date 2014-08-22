@@ -37,7 +37,7 @@ Considering the fast bicubic interpolation method (_li_bicubicf_), the following
 <i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
-Using the fast bipentic interpolation method (_li_bipenticf_), with a multivariable polynomial degree of ten and error order of six, the following images are computed : 
+Using the fast bipentic interpolation method (_li_bipenticf_), with a multivariable polynomial degree of ten (two times five) and error order of six, the following images are computed : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticfx16.jpg?raw=true"height="256" width="256"> &nbsp;
@@ -45,7 +45,7 @@ Using the fast bipentic interpolation method (_li_bipenticf_), with a multivaria
 <i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
-Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a multivariable polynomial degree of fourteen and error order of eight, the following results are obtained : 
+Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a multivariable polynomial degree of fourteen (two times seven) and error order of eight, the following results are obtained : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticfx16.jpg?raw=true"height="256" width="256"> &nbsp;
