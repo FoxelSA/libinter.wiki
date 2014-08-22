@@ -24,32 +24,32 @@ To illustrate the interpolation methods results, one considers a simple pattern 
 an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation methods. Directly afterwards, the obtained image is scaled down to its original dimension, that is sixteen by sixteen pixels. Starting with the fast bilinear interpolation method (_li_bilinearf_), the following left image gives the upscaled image. The right image gives the re-downscaling procedure result :  
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx16.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearf_16.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearf_32.jpg?raw=true"height="256" width="256"> <br>
 <i>Upscaled (left) and re-downscaled (right) images for fast bilinear interpolation</i>
 </p>
 
 Considering the fast bicubic interpolation method (_li_bicubicf_), the following images give respectively the upscaled and re-downsampled obtained results : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicfx16.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicf_16.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicf_32.jpg?raw=true"height="256" width="256"> <br>
 <i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
 Using the fast bipentic interpolation method (_li_bipenticf_), with a multivariable polynomial degree of ten (two times five) and error order of six, the following images are computed : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticfx16.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticf_16.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticf_32.jpg?raw=true"height="256" width="256"> <br>
 <i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
 Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a multivariable polynomial degree of fourteen (two times seven) and error order of eight, the following results are obtained : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticfx16.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticf_16.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticf_32.jpg?raw=true"height="256" width="256"> <br>
 <i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
