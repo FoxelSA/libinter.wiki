@@ -24,8 +24,8 @@ To illustrate the interpolation methods results, one considers a simple pattern 
 an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation methods. Directly afterwards, the obtained image is scaled down to its original dimension, that is sixteen by sixteen pixels. Starting with the fast bilinear interpolation method (_li_bilinearf_), the following left image gives the upscaled image. The right image gives the re-downscaling procedure result :  
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx32.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearf_32.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx16.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearf_16.jpg?raw=true"height="256" width="256"> <br>
 <i>Bilinear (left) and bicubic (right) interpolation resutls</i>
 </p>
 
