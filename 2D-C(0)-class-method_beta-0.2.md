@@ -14,10 +14,10 @@ where **A** is the matrix that contain the standarized powers of x and y, **a** 
 
 ## Demonstration
 
-Considering a simple pattern of eight by eight pixels given by the following image : 
+Considering a simple pattern of sixteen by sixteen pixels given by the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-bigger.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-16x16-scaled.jpg?raw=true"height="256" width="256"> <br>
 <i>Considered pattern</i>
 </p>
 
