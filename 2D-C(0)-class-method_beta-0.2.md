@@ -25,7 +25,7 @@ an upscaled image is created, that is 32 times bigger in terms of width and heig
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx32.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx32.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearf_32.jpg?raw=true"height="256" width="256"> <br>
 <i>Bilinear (left) and bicubic (right) interpolation resutls</i>
 </p>
 
