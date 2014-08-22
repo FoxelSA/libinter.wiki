@@ -26,7 +26,15 @@ an upscaled image is created, that is 32 times bigger in terms of width and heig
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx16.jpg?raw=true"height="256" width="256"> &nbsp;
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearf_16.jpg?raw=true"height="256" width="256"> <br>
-<i>Bilinear (left) and bicubic (right) interpolation resutls</i>
+<i>Upscaled (left) and re-downscaled (right) images for fast bilinear interpolation</i>
+</p>
+
+Considering the fast bicubic interpolation method (_li_bicubicf_), the following images give respectively the upscaled and re-downsampled obtained results : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicfx16.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubic_16.jpg?raw=true"height="256" width="256"> <br>
+<i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
 Using the order six fast bipentic (_li_bipentic_) and the order eight fast biheptic (_li_biheptic), the obtained upscaled respective image is shown by the following images : 
