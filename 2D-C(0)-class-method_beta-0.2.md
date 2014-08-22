@@ -33,7 +33,7 @@ Considering the fast bicubic interpolation method (_li_bicubicf_), the following
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicfx16.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubic_16.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicf_16.jpg?raw=true"height="256" width="256"> <br>
 <i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
 </p>
 
