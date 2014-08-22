@@ -30,7 +30,7 @@ that are upscaled to a 256 by 256 pixels image. In other words, the left image i
 <i>32 times (left) and 64 times (right) upscaled images for fast bilinear interpolation</i>
 </p>
 
-Considering the fast bicubic interpolation method (_li_bicubicf_), the following images give respectively the upscaled and re-downsampled obtained results : 
+Considering the fast bicubic interpolation method (_li_bicubicf_), the following images give the two obtained upscaled images : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicfx32.jpg?raw=true"height="256" width="256"> &nbsp;
