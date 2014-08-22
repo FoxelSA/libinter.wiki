@@ -14,11 +14,12 @@ where **A** is the matrix that contain the standarized powers of x and y, **a** 
 
 ## Demonstration
 
-To illustrate the interpolation methods results, one considers a simple pattern of eight by eight pixels given by the following image : 
+To illustrate the interpolation methods results, one considers two simple patterns of eight by eight and four by four pixels given by the following images : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-8x8-scaled.jpg?raw=true"height="256" width="256"> <br>
-<i>Considered pixels pattern</i>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-8x8-scaled.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-4x4-scaled.jpg?raw=true"height="256" width="256"> <br>
+<i>Considered eight by eight (left) and four by four (right) pixels patterns</i>
 </p>
 
 an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation methods. Directly afterwards, the obtained image is scaled down to its original dimension, that is eight by eight pixels. Starting with the fast bilinear interpolation method (_li_bilinearf_), the following left image gives the upscaled image. The right image gives the re-downscaling procedure result :  
