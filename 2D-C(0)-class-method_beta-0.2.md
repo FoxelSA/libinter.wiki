@@ -14,11 +14,11 @@ where **A** is the matrix that contain the standarized powers of x and y, **a** 
 
 ## Demonstration
 
-Considering a simple pattern of sixteen by sixteen pixels given by the following image : 
+To illustrate the interpolation methods results, one considers a simple pattern of sixteen by sixteen pixels given by the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-16x16-scaled.jpg?raw=true"height="256" width="256"> <br>
-<i>Considered pattern</i>
+<i>Considered pixels pattern</i>
 </p>
 
 an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation methods. Starting with the fast bilinear (_li_bilinearf_) and the fast bicubic (_li_bicubicf_) interpolation methods, the obtained upscaled images are respectively : 
