@@ -42,7 +42,7 @@ Using the fast bipentic interpolation method (_li_bipenticf_), with a multivaria
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticf_32.jpg?raw=true"height="256" width="256"> <br>
-<i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
+<i>Upscaled (left) and re-downscaled (right) images for fast bipentic interpolation</i>
 </p>
 
 Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a multivariable polynomial degree of fourteen (two times seven) and error order of eight, the following results are obtained : 
@@ -50,7 +50,7 @@ Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticf_32.jpg?raw=true"height="256" width="256"> <br>
-<i>Upscaled (left) and re-downscaled (right) images for fast bicubic interpolation</i>
+<i>Upscaled (left) and re-downscaled (right) images for fast biheptic interpolation</i>
 </p>
 
 It is easy to understand that the execution speed decreases severly with the increasing of the order of the considered method. Inversely, the quality of the result increases with the increasing of the method order.
