@@ -16,3 +16,5 @@ where :
 
 	if (c * w)[4] = 0 : p = c * w
 	if (c * w)[4] ≠ 0 : p = c * w + 4 - (c * w)[4]
+
+In case of a 32 bits image, such as RGBA images, the constraint on rows is always satisfied.
