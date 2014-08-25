@@ -4,7 +4,7 @@ The images memory format considered by the library is historical binary bitmaps.
 
 ## Image memory format
 
-The memory format expected by the library corresponds to historical bitmap structure. As a result, images rows have to follow a specific constraint. An image row length, with all its chromatic components, have to be a multiple of four. This impose padding bytes at each end of rows when the constraint is not satisfied.
+The memory format expected by the library corresponds to historical bitmap structure. As a result, images rows have to follow a specific constraint. An image row length, with all its chromatic components, have to be a multiple of four. This impose padding bytes at each end of row when the constraint is not satisfied.
 
 Considering an image stored in memory using historical bitmap format with width _w_, height _h_ and with _c_ chromatic channels, a pixel offset located at coordinates (_x_,_y_) in the _k_ chromatic channel is computed as follow : 
 
