@@ -8,5 +8,5 @@ The memory format expected by the library correspond to historical bitmap struct
 
 ## Illustration
 
-Considering an image stored in memory using historical bitmap format with dimension _w_ and _h_ in terms of width and height, respectively and with _c_ chromatic channels. To access a pixel at (_x_,_y_) location in the _l_ chromatic channel, the following offset has to be considered : 
+Considering an image stored in memory using historical bitmap format with dimension _w_ and _h_ in terms of width and height, respectively and with _c_ chromatic channels. To access a pixel at (_x_,_y_) location in the _l_ chromatic channel, the following offset has to be computed : 
 
