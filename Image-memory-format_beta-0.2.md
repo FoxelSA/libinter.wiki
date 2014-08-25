@@ -1,6 +1,6 @@
 ## Overview
 
-The images considered by the library are standard binary bitmap in memory. This page gives the expected standards for image storage and manipulation.
+The images memory format considered by the library are standard binary bitmap. This page gives the expected standards for images storage and manipulation considering bitmap format.
 
 ## Image memory format
 
