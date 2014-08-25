@@ -8,11 +8,11 @@ The memory format expected by the library corresponds to historical bitmap struc
 
 Considering an image stored in memory using historical bitmap format with width _w_, height _h_ and with _c_ chromatic channels, a pixel offset located at coordinates (_x_,_y_) in the _k_ chromatic channel is computed as follow : 
 
-	Offset = b + p * y + c * x + k
+	Offset = b + p · y + c · x + k
 
 where _b_ is the offset of the first byte of the image and where : 
 
-	if (c * w)[4] = 0 : p = c * w
-	if (c * w)[4] ≠ 0 : p = c * w + 4 - (c * w)[4]
+	if (c · w)[4] = 0 : p = c · w
+	if (c · w)[4] ≠ 0 : p = c · w + 4 - (c · w)[4]
 
 In case of a 32 bits image, such as RGBA images, the constraint on rows is always satisfied.
