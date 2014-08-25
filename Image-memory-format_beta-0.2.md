@@ -10,5 +10,9 @@ The memory format expected by the library correspond to historical bitmap struct
 
 Considering an image stored in memory using historical bitmap format with dimension _w_ and _h_ in terms of width and height, respectively and with _c_ chromatic channels. To access a pixel at (_x_,_y_) location in the _l_ chromatic channel, the following offset has to be computed : 
 
-	Offset = B + c * w * y + c * x + l
+	Offset = B + p * y + c * x + l
 
+where : 
+
+	if (c * w)[4] = 0 : p = c * w
+	if (c * w)[4] ≠ 0 : p = c * w + 4 - (c * w)[4]
