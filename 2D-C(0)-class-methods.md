@@ -6,11 +6,11 @@ Those methods are derived using a very simple procedure. The interpolation funct
 
 &nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n;j=0 to n) a_i,j x^i y^j
 
-where **n** is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a_i,j factors are computed solving the linear system : 
+where **n** is equal to one for bilinear, three for bicubic and so on. The _(n+1)^2 a_i,j_ factors are computed solving the linear system : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;**A** **a** = **s**
 
-where **A** is the matrix that contain the standarized powers of x and y, **a** is the a_i,j vector and **s** is the vector that contains the sampled points from the grid on which interpolation applies and that correspond to their relative x and y values stored in the **A** matrix. A common denominator is finaly computed for clean implementation.
+where **A** is the matrix that contain the standarized powers of _x_ and _y_, **a** is the _a_i,j_ vector and **s** is the vector that contains the sampled points from the grid on which interpolation applies and that correspond to their relative _x_ and _y_ values stored in the **A** matrix. A common denominator is finaly computed for clean implementation.
 
 ## Demonstration
 
