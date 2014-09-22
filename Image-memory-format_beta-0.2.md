@@ -15,4 +15,4 @@ where _b_ is the offset of the first byte of the image and where :
 	if (c · w)[4] = 0 : p = c · w
 	if (c · w)[4] ≠ 0 : p = c · w + 4 - (c · w)[4]
 
-In case of a 32 bits image, such as RGBA images, the constraint on rows is always satisfied.
+In case of a 32-bit image, such as RGBA images, the constraint on rows is always satisfied.
