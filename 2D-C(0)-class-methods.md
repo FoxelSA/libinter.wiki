@@ -6,7 +6,7 @@ Those methods are derived using a very simple procedure. The interpolation funct
 
 &nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n;j=0 to n) a_i,j x^i y^j
 
-where n is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a_i,j factors are computed solving the linear system : 
+where **n** is equal to one for bilinear, three for bicubic and so on. The (n+1)^2 a_i,j factors are computed solving the linear system : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;**A** **a** = **s**
 
