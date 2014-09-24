@@ -11,5 +11,5 @@ Addition : [2D C(0) class methods - biheptic interpolation method](2D C(0) class
 
 **Beta 0.1 - Released 0.1 (v0.1)**
 
-Document : [Home page](Home_v0.1) <br>
+Document : [Home page of release 0.1 (v0.1)](Home_v0.1) <br>
 Addition : 2D C(0) class methods <br>
