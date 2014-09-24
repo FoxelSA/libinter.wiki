@@ -17,40 +17,40 @@ where **A** is the matrix that contain the standarized powers of _x_ and _y_, **
 To illustrate the interpolation methods results, one considers two simple patterns of eight by eight and four by four pixels given by the following images : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-8x8-scaled.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-4x4-scaled.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/pattern-8x8-scaled.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/pattern-4x4-scaled.jpg?raw=true"height="256" width="256"> <br>
 <i>Considered eight by eight (left) and four by four (right) pixels patterns</i>
 </p>
 
 The two pixels patterns are upscaled to a 256 by 256 pixels image. In other words, the left image is upscaled by a factor of 32 when the right one considers a factor of 64. Starting with the fast bilinear interpolation method (_li_bilinearf_), the following left image gives the 32 times upscaled image when the right one gives the 64 times upscaled image :
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx32.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bilinearfx64.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bilinearfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bilinearfx64.jpg?raw=true"height="256" width="256"> <br>
 <i>32 times (left) and 64 times (right) upscaled images for fast bilinear interpolation</i>
 </p>
 
 Considering the fast bicubic interpolation method (_li_bicubicf_), the following images give the two obtained upscaled images : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicfx32.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bicubicfx64.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bicubicfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bicubicfx64.jpg?raw=true"height="256" width="256"> <br>
 <i>32 times (left) and 64 times (right) upscaled images for fast bicubic interpolation</i>
 </p>
 
 Using the fast bipentic interpolation method (_li_bipenticf_), with a multivariable polynomial degree of ten (two times five) and error order of six, the following images are computed : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bipenticfx64.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bipenticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bipenticfx64.jpg?raw=true"height="256" width="256"> <br>
 <i>32 times (left) and 64 times (right) upscaled images for fast bipentic interpolation</i>
 </p>
 
 Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a multivariable polynomial degree of fourteen (two times seven) and error order of eight, the following results are obtained : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/bihepticfx64.jpg?raw=true"height="256" width="256"> <br>
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bihepticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bihepticfx64.jpg?raw=true"height="256" width="256"> <br>
 <i>32 times (left) and 64 times (right) upscaled images for fast biheptic interpolation</i>
 </p>
 
