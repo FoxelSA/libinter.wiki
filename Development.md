@@ -9,6 +9,10 @@ Addition : [Image memory format](Image memory format_beta 0.2) (Width padding by
 Addition : [1D C(1) class methods](1D C(1) class methods_beta 0.2) <br>
 Addition : [2D C(0) class methods - biheptic interpolation method](2D C(0) class methods_beta 0.2)
 
-**Beta 0.1 - Released 0.1 (v0.1)**
+**Released 0.1 (v0.1)**
 
-Addition : [2D C(0) class methods](2D C(0) class methods)
+Document : [Home page](Home_v0.1) <br>
+
+**Beta 0.1**
+
+Addition : 2D C(0) class methods  <br>
