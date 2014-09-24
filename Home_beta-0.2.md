@@ -14,7 +14,7 @@ Presentation : 2D methods
 
 * [2D C(0) class methods](2D C(0) class methods_beta 0.2)
 
-For image pixel interpolation methods, a specific memory format has to be considered. The Following page gives the image memory format expected by the algorithm implemented in the library : 
+Considering interpolation methods adapted to image pixel interpolation, bitmap memory format has to be respected as explained in the following page : 
 
 * [Image memory format](Image memory format_beta 0.2)
 
