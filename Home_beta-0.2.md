@@ -30,12 +30,18 @@ Documentation is build using doxygen :
 
 ## Compilation
 
+To clone the repository, use the command : 
+
+    git clone git@github.com:FoxelSA/libinter.git
+    cd libinter
+    git checkout v0.2
+
 To build the binaries using make, use the command : 
 
-	make clean && make build
+    make clean && make build
 
 To generate the documentation, use the command : 
 
-	make documentation
+    make documentation
 
 When documentation is generated, the previous one is preliminary removed.
