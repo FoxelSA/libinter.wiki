@@ -6,6 +6,10 @@ The libinter library is dedicated to interpolation methods. The provided interpo
 
 The following pages give access to the presentations of the features provided by the libinter library. For each section, results are presented to give an overview of the implemented methods.
 
+Presentation : 1D methods
+
+* [1D C(1) class methods](1D C(1) class method_beta 0.2)
+
 Presentation : 2D methods
 
 * [2D C(0) class methods](2D C(0) class method_beta 0.2)
