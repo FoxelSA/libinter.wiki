@@ -24,7 +24,7 @@ Documentation is build using doxygen :
 
 To build the binaries using make, use the command : 
 
-	make clean && make all
+	make clean && make build
 
 To generate the documentation, use the command : 
 
