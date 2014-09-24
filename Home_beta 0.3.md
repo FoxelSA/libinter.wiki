@@ -1,4 +1,4 @@
-## Overview - libinter beta 0.2 (master)
+## Overview - libinter beta 0.3 (master)
 
 The libinter library is dedicated to interpolation methods. The provided interpolation methods have different orders to provide schemes that can fit a large spectrum of situations and constraints.
 
