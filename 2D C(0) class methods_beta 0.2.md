@@ -1,6 +1,6 @@
 ## Overview - Beta 0.2
 
-This page presents the implemented two dimensional interpolation methods that are element of C(0). Those methods are the fastest ones but have only simple continuity. For graphical results, such as image scaling or transform, this weak condition on continuity induce no visible reduction of quality. This can be explained by the fact that discontinuities of the first derivative are small. One has to keep in mind that C(0) methods can induce numerical difficulties when applied in more advanced simulation softwares.
+This page presents the implemented two dimensional interpolation methods that are element of C(0) for image pixel extrapolation. Those methods are the fastest ones but have only simple continuity. For graphical results, such as image scaling or transform, this weak condition on continuity induce no visible reduction of quality. This can be explained by the fact that discontinuities of the first derivative are small. One has to keep in mind that C(0) methods can induce numerical difficulties when applied in more advanced simulation softwares.
 
 Those methods are derived using a very simple procedure. The interpolation function is expressed as follow : 
 
