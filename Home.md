@@ -1,4 +1,4 @@
-## Overview - libinter release 0.2 (v0.2)
+## Overview - libinter 0.2 (v0.2)
 
 The libinter library is dedicated to interpolation methods. The provided interpolation methods have different orders to provide schemes that can fit a large spectrum of situations and constraints.
 
