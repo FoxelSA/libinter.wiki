@@ -10,10 +10,6 @@ Presentation : 2D methods
 
 * [2D C(0) class methods](2D C(0) class methods)
 
-## Development
-
-The libinter current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
-
 ## Dependencies
 
 Documentation is build using doxygen : 
@@ -21,6 +17,12 @@ Documentation is build using doxygen :
 * __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
 
 ## Compilation
+
+To clone the repository, use the command : 
+
+    git clone git@github.com:FoxelSA/libinter.git
+    cd libinter
+    git checkout v0.1
 
 To build the binaries using make, use the command : 
 
