@@ -17,25 +17,25 @@ where **A** is the matrix that contain the standarized powers of _x_ and _y_, **
 Considering a simple pattern of eight by eight pixels given by the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-bigger.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_1/pattern-bigger.jpg?raw=true"height="256" width="256"> 
 </p>
 
 an upscaled image is created, that is 32 times bigger in terms of width and height, using each implemented interpolation method. Starting with the fast bilinear interpolation (_inter_bilinearf_) the result of upscaled pattern is given by : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bilinearf.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_1/pattern-32-bilinearf.jpg?raw=true"height="256" width="256"> 
 </p>
 
 Considering the fast bicubic interpolation method (_inter_bicubicf_), the upscaled pattern is provided by the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bicubicf.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_1/pattern-32-bicubicf.jpg?raw=true"height="256" width="256"> 
 </p>
 
 Using the fast bipentic interpolation method (_inter_bipentic_), which is an order six methods, the upscaled pattern is given by the image below : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/img/interpolation-2D/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_1/pattern-32-bipenticf.jpg?raw=true"height="256" width="256"> 
 </p>
 
 It is easy to understand that the execution speed decreases severly with the increasing of the order of the considered method. Inversely, the quality of the result increases with the increasing of the method order.
