@@ -12,7 +12,7 @@ The elementary cubic method provides the possibility to interpolate a curve betw
 
 The red curve is set using a _null_ derivative at point _x = 1_ and a minus one derivative at point _x = 2_. The blue one uses _1_ for both derivatives.
 
-Specifying the derivative allows to build C(1) class interpolant for a collection of points. The following image shows a interpolant build using successive elementary cubics provided by the library method : 
+Specifying the derivative allows to build C(1) class interpolant for a collection of points. The following image shows an interpolant build using successive elementary cubics provided by the library method : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/cubic-example.jpg?raw=true"height="256"> 
