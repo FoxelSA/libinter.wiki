@@ -8,15 +8,15 @@ The following pages give access to the presentations of the features provided by
 
 Presentation : 1D methods
 
-* [1D C(1) class methods](1D C(1) class methods_beta 0.2)
+* [1D C(1) class methods](1D C(1) class methods)
 
 Presentation : 2D methods
 
-* [2D C(0) class methods](2D C(0) class methods_beta 0.2)
+* [2D C(0) class methods](2D C(0) class methods)
 
 Considering interpolation methods adapted to image pixel interpolation, bitmap memory format has to be respected as explained in the following page : 
 
-* [Image memory format](Image memory format_beta 0.2)
+* [Image memory format](Image memory format)
 
 ## Development
 
