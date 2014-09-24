@@ -9,7 +9,7 @@
 
  * [2D C(0) class methods](2D C(0) class methods)
 
-&nbsp; Presentation : Standards
+&nbsp; Presentation : standards
 
  * [Image memory format](Image memory format)
 
