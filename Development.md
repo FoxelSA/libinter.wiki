@@ -4,6 +4,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2 - Current (master)**
 
+Document : [Home page](Home_beta 0.2) <br>
 Addition : [Image memory format](Image memory format_beta 0.2) (Width padding bytes management) <br>
 Addition : [1D C(1) class method](1D C(1) class method_beta 0.2) <br>
 Addition : [2D C(0) class method - biheptic interpolation method](2D C(0) class method_beta 0.2)
