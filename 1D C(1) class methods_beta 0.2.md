@@ -4,7 +4,7 @@ This page presents the implemented 1-dimensionnal interpolation methods that are
 
 ## Demonstration
 
-The elementary cubic method provides the possibility to interpolate a curve between two points on the based of those points coordinates and the derivative at each one. The following image shows two curves obtained through elementary cubic method : 
+The elementary cubic method provides the possibility to interpolate a curve between two points using the points coordinates and the derivative at each one. The following image shows two curves obtained through elementary cubic method : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/cubic-element.jpg?raw=true"height="256"> 
