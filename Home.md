@@ -38,7 +38,7 @@ To clone the repository, use the command :
 
 To build the binaries using make, use the command : 
 
-    make clean && make build
+    make clean && make all
 
 To generate the documentation, use the command : 
 
