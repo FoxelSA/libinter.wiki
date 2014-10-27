@@ -4,6 +4,8 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.3 - Current (master)**
 
+Document : [Home page of release 0.3 (master)](Home_beta 0.3) <br>
+
 **Beta 0.2 - Released 0.2 (v0.2)**
 
 Document : [Home page of release 0.2 (v0.2)](Home) <br>
