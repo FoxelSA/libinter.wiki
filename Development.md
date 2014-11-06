@@ -2,9 +2,9 @@
 
 This page gives access to development history. It gives the added features according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
-**Beta 0.3 - Current (master)**
+**Beta 0.3 - Release 0.3 (v0.3)**
 
-Document : [Home page of release 0.3 (master)](Home_beta 0.3) <br>
+Document : [Home page of release 0.3 (v0.3)](Home_beta 0.3) <br>
 
 **Beta 0.2 - Released 0.2 (v0.2)**
 
