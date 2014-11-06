@@ -20,7 +20,7 @@ Considering interpolation methods adapted to image pixel interpolation, bitmap m
 
 ## Development
 
-The _libinter_ current release is 0.2 (v0.2). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libinter_ current release is 0.3 (v0.3). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
