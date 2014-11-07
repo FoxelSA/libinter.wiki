@@ -15,7 +15,5 @@ Addition : 2D C(0) class methods - biheptic interpolation method <br>
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
-Document : [Home page of release 0.1 (v0.1)](Home_v0.1) <br>
-Addition : 2D C(0) class methods - bipentic interpolation method <br>
-Addition : 2D C(0) class methods - bicubic interpolation method <br>
-Addition : 2D C(0) class methods - bilinear interpolation method <br>
+* [Home page of release 0.1 (v0.1)](Home_v0.1) <br>
+* [2D C(0) class methods](2D C(0) class methods_v0.1) (bilinear, bicubic and bipentic methods)
