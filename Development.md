@@ -8,7 +8,8 @@ Document : [Home page of release 0.3 (v0.3)](Home_beta 0.3) <br>
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-* [Home page of release 0.2 (v0.2)](Home) <br>
+* [Home page of release 0.2 (v0.2)](Home)
+
 * [1D C(1) class methods](1D C(1) class methods) (cubic method)
 * [2D C(0) class methods](2D C(0) class methods) (biheptic method)
 * [Image memory format](Image memory format) (Width padding bytes management)
