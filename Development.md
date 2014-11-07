@@ -4,17 +4,16 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.3 - Release 0.3 (v0.3)**
 
-Document : [Home page of release 0.3 (v0.3)](Home_beta 0.3) <br>
+[Home page of release 0.3 (v0.3)](Home_beta 0.3) <br>
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-* [Home page of release 0.2 (v0.2)](Home)
-
+[Home page of release 0.2 (v0.2)](Home)
 * [1D C(1) class methods](1D C(1) class methods) (cubic method)
 * [2D C(0) class methods](2D C(0) class methods) (biheptic method)
 * [Image memory format](Image memory format) (Width padding bytes management)
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
-* [Home page of release 0.1 (v0.1)](Home_v0.1) <br>
+[Home page of release 0.1 (v0.1)](Home_v0.1) <br>
 * [2D C(0) class methods](2D C(0) class methods_v0.1) (bilinear, bicubic and bipentic methods)
