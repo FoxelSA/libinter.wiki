@@ -1,4 +1,4 @@
-## Overview - libinter 0.3 (v0.3)
+## Overview - libinter 0.3
 
 The _libinter_ library is dedicated to interpolation methods. The provided interpolation methods have different orders to provide schemes that can fit a large spectrum of situations and constraints.
 
@@ -24,7 +24,7 @@ The _libinter_ current release is 0.3 (v0.3). The master branch contains the cur
 
 ## Dependencies
 
-Documentation is build using doxygen.
+Documentation is built using doxygen.
 
 ## Compilation
 
