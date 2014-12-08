@@ -32,17 +32,19 @@ To clone the repository, use the command :
     $ cd libinter
     $ git checkout v0.3
 
-To build the binaries using make, use the command : 
+To build the binaries with make, use the command : 
+
+    $ make
+
+To rebuild the binaries, use the command : 
 
     $ make clean && make
 
-To install or uninstall the binaries on the local computer, use the command : 
+To generate the documentation, use the command : 
+
+    $ make clean-documentation && make documentation
+
+To install or uninstall the binaries on the local computer, use the commands : 
 
     # make install
     # make uninstall
-
-To generate the documentation, use the command : 
-
-    $ make documentation
-
-When documentation is generated, the previous one is preliminary removed.
