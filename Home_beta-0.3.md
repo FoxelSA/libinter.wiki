@@ -32,13 +32,17 @@ To clone the repository, use the command :
     $ cd libinter
     $ git checkout v0.3
 
-To build the binaries with make, use the command : 
+To build sub-modules and binaries with make, use the command : 
 
-    $ make
+    $ make clean-all && make [OPENMP=false]
 
-To rebuild the binaries, use the command : 
+To rebuild the binaries without rebuilding sub-modules : 
 
-    $ make clean && make
+    $ make clean && make build [OPENMP=false]
+
+To rebuild sub-modules only, use the command : 
+
+    $ make clean-modules && make modules [OPENMP=false]
 
 To generate the documentation, use the command : 
 
