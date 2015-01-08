@@ -30,7 +30,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/libinter.git
     $ cd libinter
-    $ git checkout v0.2 (or v0.2.1)
+    $ git checkout v0.2.1
 
 To build the binaries using make, use the command : 
 
