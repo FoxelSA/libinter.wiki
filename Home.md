@@ -22,6 +22,10 @@ The _libinter_ current release is 0.2.1 (v0.2.1). The master branch contains the
 
 ## Dependencies
 
+The _libinter_ comes with the following package (Ubuntu 14.04 LTS) dependencies : 
+
+* __build-essential__
+
 Documentation is built using doxygen.
 
 ## Compilation
