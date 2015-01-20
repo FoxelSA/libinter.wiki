@@ -7,7 +7,7 @@ This page presents the implemented 1-dimensionnal interpolation methods that are
 The elementary cubic method provides the possibility to interpolate a curve between two points using the points coordinates and the value of the derivative at each one. The following image shows two curves obtained through elementary cubic method : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/cubic-element.jpg?raw=true"height="256"> 
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_3/cubic-element.jpg?raw=true"height="256"> 
 </p>
 
 The red curve is set using a _null_ derivative at point _x = 1_ and a minus one derivative at point _x = 2_. The blue one uses _1_ for both derivatives.
@@ -15,7 +15,7 @@ The red curve is set using a _null_ derivative at point _x = 1_ and a minus one 
 Specifying the derivative allows to build C(1) class interpolant for a collection of points. The following image shows an interpolant built using successive elementary cubics provided by the library method : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/cubic-example.jpg?raw=true"height="256"> 
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_3/cubic-example.jpg?raw=true"height="256"> 
 </p>
 
 Derivative value at a point _x_ is obtained using the slope defined by the two nearest points. _Null_ derivatives are considered at the boundaries.
