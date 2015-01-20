@@ -66,7 +66,7 @@ In order to manage image boundaries, without having the possibility to assume an
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_3/boundary-8x8-scaled.jpg?raw=true"height="256" width="256"> 
 </p>
 
-the bilinear and bicubic interpolation methods are used to create images that multiply by four the size of the pattern on a image that can store _32_ upscaled patterns in each direction to illustrate the behavior of the methods outside of the original image domain : 
+the bilinear and bicubic interpolation methods are used to create images that upscale the size of the pattern on a image that can store multiple upscaled patterns in each direction to illustrate the behavior of the methods outside of the original image domain : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_3/boundary-bilinearf.jpg?raw=true"height="256" width="256"> &nbsp;
