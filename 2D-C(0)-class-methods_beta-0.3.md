@@ -4,13 +4,15 @@ This page presents the implemented two dimensional interpolation methods that ar
 
 Those methods are derived using a very simple procedure. The interpolation function is expressed as follow : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n, j=0 to n) a_i &times; j &times; x^i &times; y^j
+&nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n, j=0 to n) a_{i,j} &times; x^i &times; y^j
 
-where **n** is equal to one for bilinear, three for bicubic and so on. The _(n+1)^2 a_i,j_ factors are computed solving the linear system : 
+where **n** is equal to one for bilinear, three for bicubic and so on. The _(n+1)^2 a_{i,j}_ factors are computed solving the linear system : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;**A** **a** = **s**
 
-where **A** is the matrix that contain the standarized powers of _x_ and _y_, **a** is the _a_i,j_ vector and **s** is the vector that contains the sampled points from the grid on which interpolation applies and that correspond to their relative _x_ and _y_ values stored in the **A** matrix.
+where **A** is the matrix that contain the standarized powers of _x_ and _y_, **a** is the _a_{i,j}_ vector and **s** is the vector that contains the sampled points from the grid on which interpolation applies and that correspond to their relative _x_ and _y_ values stored in the **A** matrix.
+
+The next sections gives a demonstration of the interpolation methods results considering simple pixels patterns and an explaination of the management of the boundary conditions.
 
 ## Demonstration
 
@@ -55,3 +57,6 @@ Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a
 </p>
 
 It is easy to understand that the execution speed decreases severly with the increasing of the order of the considered method. Inversely, the quality of the result increases with the increasing of the method order.
+
+## Boundary conditions
+
