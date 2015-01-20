@@ -60,3 +60,18 @@ It is easy to understand that the execution speed decreases severly with the inc
 
 ## Boundary conditions
 
+In order to manage image boundaries, without having the possibility to assume any edges periodicity, the following strategy is considered : the last available pixels are repeated to infinity in each direction in order to allow interpolation outside of the image domain. Considering the following eight by eight pixels pattern : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_3/boundary-8x8-scaled.jpg?raw=true"height="256" width="256"> 
+</p>
+
+the bilinear and bicubic interpolation methods are used to create images that multiply by four the size of the pattern on a image that can store _32_ upscaled patterns in each direction to illustrate the behavior of the methods outside of the original image domain : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_3/boundary-bilinearf.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_3/boundary-bicubicf.jpg?raw=true"height="256" width="256"> <br>
+<i>Bilinear (left) and bicubic (right) pattern extrapolation</i>
+</p>
+
+One can see the consequences of the boundary conditions management in the implemented interpolation methods.
