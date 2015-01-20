@@ -24,7 +24,7 @@ To illustrate the interpolation methods results, one considers two simple patter
 <i>Considered eight by eight (left) and four by four (right) pixels patterns</i>
 </p>
 
-The two pixels patterns are upscaled to a 256 by 256 pixels image. In other words, the left image is upscaled by a factor of 32 when the right one considers a factor of 64. Starting with the fast bilinear interpolation method (_li_bilinearf_), the following left image gives the 32 times upscaled image when the right one gives the 64 times upscaled image :
+The two pixels patterns are upscaled to 256 by 256 pixels images. In other words, the left image is upscaled by a factor of 32 when the right one considers a factor of 64. Starting with the fast bilinear interpolation method (_li_bilinearf_), the following left image gives the 32 times upscaled image when the right one gives the 64 times upscaled image :
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_3/bilinearfx32.jpg?raw=true"height="256" width="256"> &nbsp;
