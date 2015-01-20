@@ -12,7 +12,7 @@ The following page documents the 2D interpolations methods of class zero :
 
 * [2D C(0) class methods](2D C(0) class methods_beta 0.3)
 
-Considering interpolation methods adapted to image pixel interpolation, bitmap memory format has to be respected as explained in the following page : 
+Considering interpolation methods adapted to image pixels interpolation, bitmap memory format has to be respected as explained in the following page : 
 
 * [Image memory format](Image memory format_beta 0.3)
 
