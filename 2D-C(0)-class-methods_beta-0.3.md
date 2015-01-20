@@ -12,7 +12,7 @@ where **n** is equal to one for bilinear, three for bicubic and so on. The _(n+1
 
 where **A** is the matrix that contain the standarized powers of _x_ and _y_, **a** is the _a_{i,j}_ vector and **s** is the vector that contains the sampled points from the grid on which interpolation applies and that correspond to their relative _x_ and _y_ values stored in the **A** matrix.
 
-The next sections gives a demonstration of the interpolation methods results considering simple pixels patterns and an explaination of the management of the boundary conditions.
+The next sections gives a demonstration of the interpolation methods results considering simple pixels patterns and an explaination on boundary conditions management.
 
 ## Demonstration
 
