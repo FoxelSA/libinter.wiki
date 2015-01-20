@@ -6,15 +6,15 @@ The _libinter_ library is dedicated to interpolation methods. The provided inter
 
 The following pages give access to the presentations of the features provided by the _libinter_ library. For each section, results are presented to give an overview of the implemented methods. The following page documents the 1D interpolation methods of class one : 
 
-* [1D C(1) class methods](1D C(1) class methods_beta 0.3)
+* [1D C(1) class methods](1D C(1) class methods)
 
 The following page documents the 2D interpolations methods of class zero : 
 
-* [2D C(0) class methods](2D C(0) class methods_beta 0.3)
+* [2D C(0) class methods](2D C(0) class methods)
 
 Considering interpolation methods adapted to image pixels interpolation, bitmap memory format has to be respected as explained in the following page : 
 
-* [Image memory format](Image memory format_beta 0.3)
+* [Image memory format](Image memory format)
 
 ## Development
 
