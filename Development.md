@@ -11,7 +11,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-* [Home page of release 0.2 (v0.2)](Home)
+* [Home page of release 0.2 (v0.2)](Home_v0.2)
 * [1D C(1) class methods](1D C(1) class methods)
 * [2D C(0) class methods](2D C(0) class methods)
 * [Image memory format](Image memory format)
