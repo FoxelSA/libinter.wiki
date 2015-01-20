@@ -1,0 +1,57 @@
+## Overview
+
+This page presents the implemented two dimensional interpolation methods that are element of C(0) for image pixel extrapolation. Those methods are the fastest ones but have only simple continuity. For graphical results, such as image scaling or transform, this weak condition on continuity induce no visible reduction of quality. This can be explained by the fact that discontinuities of the first derivative are small. One has to keep in mind that C(0) methods can induce numerical difficulties when applied in more advanced simulation softwares.
+
+Those methods are derived using a very simple procedure. The interpolation function is expressed as follow : 
+
+&nbsp;&nbsp;&nbsp;&nbsp;f(x,y) = Σ(i=0 to n, j=0 to n) a_i,j x^i y^j
+
+where **n** is equal to one for bilinear, three for bicubic and so on. The _(n+1)^2 a_i,j_ factors are computed solving the linear system : 
+
+&nbsp;&nbsp;&nbsp;&nbsp;**A** **a** = **s**
+
+where **A** is the matrix that contain the standarized powers of _x_ and _y_, **a** is the _a_i,j_ vector and **s** is the vector that contains the sampled points from the grid on which interpolation applies and that correspond to their relative _x_ and _y_ values stored in the **A** matrix.
+
+## Demonstration
+
+To illustrate the interpolation methods results, one considers two simple patterns of eight by eight and four by four pixels given by the following images : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/pattern-8x8-scaled.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/pattern-4x4-scaled.jpg?raw=true"height="256" width="256"> <br>
+<i>Considered eight by eight (left) and four by four (right) pixels patterns</i>
+</p>
+
+The two pixels patterns are upscaled to a 256 by 256 pixels image. In other words, the left image is upscaled by a factor of 32 when the right one considers a factor of 64. Starting with the fast bilinear interpolation method (_li_bilinearf_), the following left image gives the 32 times upscaled image when the right one gives the 64 times upscaled image :
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bilinearfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bilinearfx64.jpg?raw=true"height="256" width="256"> <br>
+<i>32 times (left) and 64 times (right) upscaled images for fast bilinear interpolation</i>
+</p>
+
+Considering the fast bicubic interpolation method (_li_bicubicf_), the following images give the two obtained upscaled images : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bicubicfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bicubicfx64.jpg?raw=true"height="256" width="256"> <br>
+<i>32 times (left) and 64 times (right) upscaled images for fast bicubic interpolation</i>
+</p>
+
+Using the fast bipentic interpolation method (_li_bipenticf_), with a multivariable polynomial degree of ten (two times five) and error order of six, the following images are computed : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bipenticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bipenticfx64.jpg?raw=true"height="256" width="256"> <br>
+<i>32 times (left) and 64 times (right) upscaled images for fast bipentic interpolation</i>
+</p>
+
+Terminating with the fast biheptic interpolation method (_li_bihepticf_), with a multivariable polynomial degree of fourteen (two times seven) and error order of eight, the following results are obtained : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bihepticfx32.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/libinter/blob/master/doc/image/release-v0_2/bihepticfx64.jpg?raw=true"height="256" width="256"> <br>
+<i>32 times (left) and 64 times (right) upscaled images for fast biheptic interpolation</i>
+</p>
+
+It is easy to understand that the execution speed decreases severly with the increasing of the order of the considered method. Inversely, the quality of the result increases with the increasing of the method order.
