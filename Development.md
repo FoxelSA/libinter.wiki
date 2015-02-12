@@ -5,6 +5,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.3 - Release 0.3 (master)**
 
 * [Home page of release 0.3 (v0.3)](Home)
+* [Library usage](Library usage)
 * [1D C(1) class methods](1D C(1) class methods)
 * [2D C(0) class methods](2D C(0) class methods)
 * [Image memory format](Image memory format)
